@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EE電卓 サポート</title>
+<style>
+  :root {
+    --bg: #f2f2f7;
+    --card: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #6c6c70;
+    --line: #d8d8dc;
+    --accent: #0854d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --card: #1c1c1e;
+      --fg: #f2f2f7;
+      --muted: #98989d;
+      --line: #38383a;
+      --accent: #4a90ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1rem 4rem;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+                 "Noto Sans JP", "Yu Gothic", sans-serif;
+    line-height: 1.75;
+    font-size: 16px;
+  }
+  main { max-width: 46rem; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 2.5rem; }
+  h1 { font-size: 1.75rem; margin: 0 0 .4rem; letter-spacing: .01em; }
+  .tagline { color: var(--muted); margin: 0; font-size: .95rem; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h2 {
+    font-size: 1.05rem;
+    margin: 0 0 .75rem;
+    padding-bottom: .5rem;
+    border-bottom: 1px solid var(--line);
+  }
+  h3 { font-size: .95rem; margin: 1.25rem 0 .35rem; }
+  h3:first-of-type { margin-top: 0; }
+  p, li { margin: .4rem 0; }
+  ul { padding-left: 1.25rem; margin: .4rem 0; }
+  a { color: var(--accent); }
+  .contact {
+    font-size: 1.05rem;
+    font-weight: 600;
+    word-break: break-all;
+  }
+  dl { margin: 0; }
+  dt { font-weight: 600; margin-top: 1rem; }
+  dt:first-child { margin-top: 0; }
+  dd { margin: .25rem 0 0; color: var(--muted); }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: .85rem;
+    margin-top: 2rem;
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <h1>EE電卓</h1>
+    <p class="tagline">電気・電子系のための関数電卓 — サポートページ</p>
+  </header>
+
+  <section>
+    <h2>お問い合わせ</h2>
+    <p>不具合の報告、計算結果の誤り、機能のご要望は、以下までご連絡ください。</p>
+    <p class="contact"><a href="mailto:CONTACT_EMAIL_PLACEHOLDER">CONTACT_EMAIL_PLACEHOLDER</a></p>
+    <p>不具合の報告では、以下を書き添えていただけると原因の特定が早くなります。</p>
+    <ul>
+      <li>お使いの機種と iOS のバージョン</li>
+      <li>アプリのバージョン（設定タブの最下部に表示されます）</li>
+      <li>入力した式、または使用したツールの名前と入力値</li>
+      <li>期待した結果と、実際に表示された結果</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>プライバシーポリシー</h2>
+    <p>
+      EE電卓は、利用者の個人情報および利用状況を<strong>一切収集・送信しません</strong>。
+      アプリは外部のサーバーと通信を行いません。
+    </p>
+    <ul>
+      <li>計算履歴、設定、登録した定数は、すべて端末内にのみ保存されます</li>
+      <li>広告および解析ツール（アクセス解析・クラッシュ収集を含む）は組み込んでいません</li>
+      <li>背景画像に写真を選択した場合も、その画像が端末外へ送信されることはありません</li>
+      <li>アプリを削除すると、保存されたデータはすべて端末から失われます</li>
+    </ul>
+    <p>
+      お問い合わせのためにメールをお送りいただいた場合、その内容と送信元アドレスは
+      返信および不具合対応の目的にのみ使用し、第三者へ提供することはありません。
+    </p>
+  </section>
+
+  <section>
+    <h2>よくある質問</h2>
+    <dl>
+      <dt>虚数単位が i ではなく j になっているのはなぜですか</dt>
+      <dd>
+        電気工学では電流を i と表記するため、虚数単位には j を用いる慣習があります。
+        本アプリはその慣習に合わせています。
+      </dd>
+
+      <dt>「5∠30」のような入力はできますか</dt>
+      <dd>
+        できます。極形式（フェーザ）で入力でき、直交形式 a+jb との表示切替にも対応しています。
+        角度の単位は DEG / RAD の設定に従います。
+      </dd>
+
+      <dt>2.2k や 4.7µ をそのまま計算に使えますか</dt>
+      <dd>
+        使えます。SI接頭辞つきの入力に対応しています。結果を工学表記で表示したい場合は、
+        表示形式を ENG に切り替えてください。
+      </dd>
+
+      <dt>ツールが多すぎて目的のものが見つかりません</dt>
+      <dd>
+        ツール一覧の検索窓でタイトル・説明から絞り込めます。授業プリセット
+        （電気回路 / 電子回路 / デジタル / 電力・電験 / モータ・機械 / 計測・実務）でも
+        絞り込めるほか、設定から使わないツールを非表示にできます。
+      </dd>
+
+      <dt>計算結果が手計算と合いません</dt>
+      <dd>
+        角度の単位（DEG / RAD）と、表示形式（標準 / SCI / ENG）の設定をご確認ください。
+        それでも合わない場合は、入力した式と期待する結果を添えてご連絡ください。
+      </dd>
+
+      <dt>履歴や登録した定数を他の端末に移せますか</dt>
+      <dd>
+        現在のバージョンでは対応していません。データは端末内にのみ保存されます。
+      </dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>動作環境</h2>
+    <ul>
+      <li>iOS / iPadOS</li>
+      <li>インターネット接続は不要です（オフラインで全機能が動作します）</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>最終更新: 2026年8月6日</p>
+  </footer>
+
+</main>
+</body>
+</html>
